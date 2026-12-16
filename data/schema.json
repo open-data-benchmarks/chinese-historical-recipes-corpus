@@ -1,0 +1,38 @@
+{
+  "repo": "chinese-historical-recipes-corpus",
+  "release": "v2026.12",
+  "files": [
+    {
+      "file": "chinese_historical_recipes_corpus.parquet",
+      "rows": 4923,
+      "bytes": 1357403,
+      "columns": [
+        {
+          "column": "菜名",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "原料",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "做法",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "出处",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "时代",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "原文",
+          "type": "VARCHAR"
+        }
+      ],
+      "sample_rows": 1000
+    }
+  ]
+}
